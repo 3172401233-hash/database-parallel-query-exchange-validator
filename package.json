@@ -1,0 +1,14 @@
+{
+  "name": "database-parallel-query-exchange-validator",
+  "version": "1.0.0",
+  "description": "Fault-tolerant parallel query exchange engine with epoch fencing, generation-safe spill and bounded resource usage",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "bench": "node bench/benchmark.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
